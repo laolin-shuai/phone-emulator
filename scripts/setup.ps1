@@ -25,5 +25,5 @@ Write-Host ''
 Write-Host 'Setup complete.'
 Write-Host '1. Make sure virtualization and Windows Hypervisor Platform are enabled.'
 Write-Host '2. Start the emulator:'
-Write-Host ('   "' + (Join-Path $env:LOCALAPPDATA 'Android\Sdk\emulator\emulator.exe') + '" -avd ChatGPT_Play')
+Write-Host ('   "' + (Join-Path $env:LOCALAPPDATA 'Android\Sdk\emulator\emulator.exe') + '" -avd Pixel8_Android16_Play')
 Write-Host '3. For proxy and Google sign-in help, see README.md.'

@@ -2,7 +2,7 @@
 
 param(
     [int]$ApiLevel = 36,
-    [string]$AvdName = 'ChatGPT_Play',
+    [string]$AvdName = 'Pixel8_Android16_Play',
     [int]$RamMB = 6144,
     [int]$Cores = 4
 )

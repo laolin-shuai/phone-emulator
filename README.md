@@ -23,7 +23,7 @@
 - 便携版 JDK 17：Microsoft Build of OpenJDK，失败时回退到 Eclipse Temurin
 - Android SDK 命令行工具、`platform-tools`、Android Emulator
 - Android 16（API 36）Google Play `x86_64` 系统镜像，下载后校验 Google 索引中的 SHA-1
-- AVD：`ChatGPT_Play`，Pixel 8，默认 6 GB 内存、4 核、16 GB 数据分区
+- AVD：`Pixel8_Android16_Play`，Pixel 8，默认 6 GB 内存、4 核、16 GB 数据分区
 
 不使用第三方模拟器，不安装 Android Studio IDE，也不会自动安装任何 APK。
 
@@ -92,7 +92,7 @@ WHPX(10.0.19045) is installed and usable.
 ### 4. 启动模拟器
 
 ```powershell
-& "$env:LOCALAPPDATA\Android\Sdk\emulator\emulator.exe" -avd ChatGPT_Play -netdelay none -netspeed full
+& "$env:LOCALAPPDATA\Android\Sdk\emulator\emulator.exe" -avd Pixel8_Android16_Play -netdelay none -netspeed full
 ```
 
 第一次开机可能需要 1–2 分钟。打开 Google Play 商店后，使用你自己的 Google 账号登录（需要完成两步验证），再安装需要的应用。
@@ -104,7 +104,7 @@ WHPX(10.0.19045) is installed and usable.
 1. **模拟器启动参数**：让模拟器的外网连接经过宿主机代理，例如：
 
    ```powershell
-   & "$env:LOCALAPPDATA\Android\Sdk\emulator\emulator.exe" -avd ChatGPT_Play -http-proxy 127.0.0.1:7890
+   & "$env:LOCALAPPDATA\Android\Sdk\emulator\emulator.exe" -avd Pixel8_Android16_Play -http-proxy 127.0.0.1:7890
    ```
 
 2. **Android 全局代理**：模拟器开机后，让 Play 商店等 Android 应用把域名交给代理解析：
