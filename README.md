@@ -125,6 +125,10 @@ WHPX(10.0.19045) is installed and usable.
 
 注意：你使用的代理必须支持 HTTP `CONNECT`，并且允许访问 Google 相关域名。代理地址、端口和规则由使用者自行配置，本项目不附带任何代理软件或配置。
 
+## 附加文档
+
+- [Extended Controls 中文对照表](docs/extended-controls.zh-CN.md)：模拟器宿主机英文控制窗口的中英对照说明。
+
 ## 用 Google Play 订阅 ChatGPT
 
 1. 在模拟器里打开 Play 商店，登录你自己的 Google 账号。
